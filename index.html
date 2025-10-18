@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNBANNED WHATSAPP</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff;padding:10px;display:flex;flex-direction:column;align-items:center;min-height:100vh;animation:fadeIn 1s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.c{max-width:450px;width:100%;text-align:center}
+.h{display:flex;justify-content:space-between;align-items:center;width:100%;margin-bottom:15px}
+.b{background:0;border:0;color:#fff;font-size:18px;cursor:pointer;padding:5px;transition:0.3s}
+.b:hover{transform:scale(1.1)}
+.t{font-size:13px;font-weight:600;text-align:center;flex-grow:1}
+.p{width:100px;height:100px;border-radius:50%;object-fit:cover;margin:8px 0 12px;border:2px solid #25D366;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.4)}70%{box-shadow:0 0 0 10px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.m{font-size:16px;margin-bottom:6px;font-weight:600}
+.s{font-size:11px;color:#aaa;margin-bottom:8px}
+.st{font-size:10px;color:#25D366;margin-bottom:4px}
+.f{margin-bottom:12px;text-align:left}
+.l{display:block;font-size:11px;margin-bottom:4px;color:#aaa}
+.i,.se{width:100%;padding:8px 10px;background:#111;border:1px solid #333;border-radius:5px;color:#fff;font-size:13px;transition:0.3s}
+.i:focus,.se:focus{border-color:#25D366;outline:none}
+.i::placeholder,.se option:first-child{color:#666}
+.btn{width:100%;padding:10px;background:#25D366;color:#000;border:0;border-radius:5px;font-size:13px;font-weight:600;cursor:pointer;margin-top:8px;transition:0.3s;animation:bounce 2s infinite}
+.btn:hover{background:#1da851;transform:translateY(-2px)}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.md{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:1000;justify-content:center;align-items:center;animation:fadeIn 0.3s}
+.mc{background:#111;border-radius:8px;padding:15px;max-width:320px;width:90%;text-align:center;animation:slideUp 0.3s}
+@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
+.mt{font-size:15px;margin-bottom:10px;color:#25D366}
+.mp{margin-bottom:12px;font-size:11px}
+.mi{max-width:100%;border-radius:5px;margin-bottom:10px}
+.cb{background:#25D366;color:#000;border:0;padding:6px 12px;border-radius:4px;cursor:pointer;font-weight:600;margin-top:6px;transition:0.3s}
+.cb:hover{background:#1da851}
+.mn{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:1000;flex-direction:column;justify-content:center;align-items:center;animation:fadeIn 0.3s}
+.mi2{padding:10px 20px;font-size:14px;color:#fff;text-decoration:none;margin:6px 0;border-radius:5px;background:#111;width:80%;max-width:250px;text-align:center;cursor:pointer;transition:0.3s}
+.mi2:hover{background:#222;transform:translateX(5px)}
+.cm{position:absolute;top:12px;right:12px;font-size:20px;color:#fff;cursor:pointer}
+.ki{width:100%;padding:8px 10px;background:#111;border:1px solid #333;border-radius:5px;color:#fff;font-size:13px;margin-bottom:10px}
+.ks{width:100%;padding:8px;background:#25D366;color:#000;border:0;border-radius:5px;font-size:13px;font-weight:600;cursor:pointer}
+.lb{width:100%;height:16px;background:#333;border-radius:8px;margin:12px 0;overflow:hidden}
+.lp{height:100%;background:#25D366;border-radius:8px;width:0%;transition:0.5s}
+</style>
+</head>
+<body>
+<div class="c" id="mainPage">
+<div class="h">
+<button class="b" id="mBtn">☰</button>
+<div class="t">UNBANNED WHATSAPP BY MIVALDSATURNN</div>
+</div>
+<img src="https://files.catbox.moe/ylq9t8.jpg" alt="Profile" class="p">
+<h1 class="m">UNBANN WHATSAPP BY MIVALDSATURNN</h1>
+<p class="s">MASUKKAN NOMOR WHATSAPP YANG TERBLOKIR</p>
+<div class="st">KLIK GARIS TIGA DIPOJOK KIRI ATAS</div>
+<div class="st">UNBANN BETA VERSION</div>
+<div class="f">
+<input type="text" class="i" placeholder="+628xxx" id="pInput">
+</div>
+<div class="f">
+<label class="l">PILIH OPSI</label>
+<select class="se" id="oSel">
+<option value="" disabled selected>PILIH SESUAI OPSI</option>
+<option value="1">PERMANEN FRESH</option>
+<option value="2">PERMANEN BATU</option>
+<option value="3">PERMANEN HARD</option>
+<option value="4">PERMANEN LUMUT</option>
+<option value="5">RESET OTP</option>
+</select>
+</div>
+<button class="btn" id="sBtn">KIRIM BANDING</button>
+</div>
+
+<div class="c" id="freePage" style="display:none">
+<div class="h">
+<button class="b" id="backBtn">←</button>
+<div class="t">FREE AKSES UNBAN</div>
+</div>
+<img src="https://files.catbox.moe/ylq9t8.jpg" alt="Profile" class="p">
+<h1 class="m">UNBAN VERSI GRATIS</h1>
+<p class="s">MASUKKAN NOMOR WHATSAPP YANG TERBLOKIR</p>
+<div class="f">
+<input type="text" class="i" placeholder="+628xxx" id="freeInput">
+</div>
+<div class="f">
+<label class="l">PILIH OPSI</label>
+<select class="se" id="freeSel" disabled>
+<option value="free" selected>UNBAN FREE</option>
+</select>
+</div>
+<button class="btn" id="freeBtn">KIRIM BANDING</button>
+</div>
+
+<div class="mn" id="mMd">
+<div class="cm" id="cMBtn">×</div>
+<div class="mi2" id="cBtn">Contact Developer</div>
+<div class="mi2" id="bBtn">Buy Akses</div>
+<div class="mi2" id="sBtn2">Support</div>
+<div class="mi2" id="yBtn">YouTube</div>
+<div class="mi2" id="fBtn">Free Akses</div>
+</div>
+
+<div class="md" id="kMd">
+<div class="mc">
+<h2 class="mt">MASUKKAN KEY</h2>
+<input type="text" class="ki" id="kInput" placeholder="Masukkan key akses">
+<button class="ks" id="sKey">SUBMIT</button>
+<div id="kMsg" style="margin-top:10px;font-size:11px"></div>
+</div>
+</div>
+
+<div class="md" id="freeKeyMd">
+<div class="mc">
+<h2 class="mt">MASUKKAN KEY FREE AKSES</h2>
+<input type="text" class="ki" id="freeKeyInput" placeholder="Masukkan key free akses">
+<button class="ks" id="freeKeyBtn">SUBMIT</button>
+<div id="freeKeyMsg" style="margin-top:10px;font-size:11px"></div>
+</div>
+</div>
+
+<div class="md" id="lMd">
+<div class="mc">
+<h2 class="mt">MENGIRIM BANDING</h2>
+<div class="lb">
+<div class="lp" id="lProg"></div>
+</div>
+<div id="lTxt" style="margin-top:8px;font-size:11px">Memproses... 0%</div>
+</div>
+</div>
+
+<div class="md" id="pMd">
+<div class="mc">
+<h2 class="mt">PEMBAYARAN</h2>
+<p class="mp">JIKA ANDA INGIN MEMBELI AKSES ANDA BISA MELAKUKAN PEMBAYARAN SEBESAR IDR 20.000</p>
+<p class="mp">DANA: 085194732962</p>
+<p class="mp">GOPAY: 085194732962</p>
+<img src="https://files.catbox.moe/3tr8pb.jpg" alt="QRIS" class="mi">
+<p class="mp">JANGAN LUPA SCREENSHOT BUKTI TF</p>
+<button class="cb" id="cPay">TUTUP</button>
+</div>
+</div>
+
+<div class="md" id="sMd">
+<div class="mc">
+<h2 class="mt">SUPPORT</h2>
+<img src="https://files.catbox.moe/3tr8pb.jpg" alt="QRIS" class="mi">
+<p class="mp">TERIMAKASIH ATAS DUKUNGAN ANDA</p>
+<button class="cb" id="cSup">TUTUP</button>
+</div>
+</div>
+
+<script>
+// Elements
+const mBtn=document.getElementById('mBtn'),
+mMd=document.getElementById('mMd'),
+cMBtn=document.getElementById('cMBtn'),
+cBtn=document.getElementById('cBtn'),
+bBtn=document.getElementById('bBtn'),
+sBtn2=document.getElementById('sBtn2'),
+yBtn=document.getElementById('yBtn'),
+fBtn=document.getElementById('fBtn'),
+kMd=document.getElementById('kMd'),
+freeKeyMd=document.getElementById('freeKeyMd'),
+lMd=document.getElementById('lMd'),
+pMd=document.getElementById('pMd'),
+sMd=document.getElementById('sMd'),
+cPay=document.getElementById('cPay'),
+cSup=document.getElementById('cSup'),
+kInput=document.getElementById('kInput'),
+sKey=document.getElementById('sKey'),
+kMsg=document.getElementById('kMsg'),
+freeKeyInput=document.getElementById('freeKeyInput'),
+freeKeyBtn=document.getElementById('freeKeyBtn'),
+freeKeyMsg=document.getElementById('freeKeyMsg'),
+lProg=document.getElementById('lProg'),
+lTxt=document.getElementById('lTxt'),
+sBtn=document.getElementById('sBtn'),
+pInput=document.getElementById('pInput'),
+oSel=document.getElementById('oSel'),
+mainPage=document.getElementById('mainPage'),
+freePage=document.getElementById('freePage'),
+backBtn=document.getElementById('backBtn'),
+freeBtn=document.getElementById('freeBtn'),
+freeInput=document.getElementById('freeInput');
+
+// Valid keys
+const vK=['vallmima12','vallnewera34','mivaldsaturn56','saturnnunban78'];
+const freeKey='mivaldsaturn100subs';
+
+let currentPage='main';
+
+// Menu functionality
+mBtn.onclick=()=>mMd.style.display='flex';
+cMBtn.onclick=()=>mMd.style.display='none';
+cBtn.onclick=()=>window.open('https://t.me/mivaldsaturnn','_blank');
+bBtn.onclick=()=>{mMd.style.display='none';pMd.style.display='flex'};
+sBtn2.onclick=()=>{mMd.style.display='none';sMd.style.display='flex'};
+yBtn.onclick=()=>{mMd.style.display='none';window.open('https://www.youtube.com/@mivaldsaturn','_blank')};
+fBtn.onclick=()=>{
+    mMd.style.display='none';
+    mainPage.style.display='none';
+    freePage.style.display='block';
+    currentPage='free';
+};
+backBtn.onclick=()=>{
+    freePage.style.display='none';
+    mainPage.style.display='block';
+    currentPage='main';
+};
+cPay.onclick=()=>pMd.style.display='none';
+cSup.onclick=()=>sMd.style.display='none';
+
+// Key validation for main
+sKey.onclick=()=>{
+const eK=kInput.value.trim();
+if(vK.includes(eK)){
+    kMsg.innerHTML='<span style="color:#25D366">KEY BENAR!</span>';
+    setTimeout(()=>{
+        kMd.style.display='none';
+        sL();
+    },500);
+}else{
+    kMsg.innerHTML='<span style="color:#f33">KEY SALAH!</span>';
+    kInput.value='';
+}
+};
+
+// Key validation for free
+freeKeyBtn.onclick=()=>{
+const eK=freeKeyInput.value.trim();
+if(eK===freeKey){
+    freeKeyMsg.innerHTML='<span style="color:#25D366">KEY BENAR!</span>';
+    setTimeout(()=>{
+        freeKeyMd.style.display='none';
+        sL();
+    },500);
+}else{
+    freeKeyMsg.innerHTML='<span style="color:#f33">KEY SALAH!</span>';
+    freeKeyInput.value='';
+}
+};
+
+// Send appeal main
+sBtn.onclick=()=>{
+const pN=pInput.value,oV=oSel.value;
+if(!pN||!oV){alert('Harap isi nomor WhatsApp dan pilih opsi!');return}
+kMd.style.display='flex';
+};
+
+// Send appeal free
+freeBtn.onclick=()=>{
+const pN=freeInput.value;
+if(!pN){alert('Harap isi nomor WhatsApp!');return}
+freeKeyMd.style.display='flex';
+};
+
+// Loading function
+function sL(){
+lMd.style.display='flex';
+let p=0;
+const i=setInterval(()=>{
+    p+=1;
+    lProg.style.width=p+'%';
+    lTxt.textContent='Memproses... '+p+'%';
+    if(p>=100){
+        clearInterval(i);
+        setTimeout(()=>{
+            lMd.style.display='none';
+            if(currentPage==='main') sE();
+            else sFE();
+        },500);
+    }
+},50);
+}
+
+// Send email main
+function sE(){
+const pN=pInput.value,oV=oSel.value;
+let to='',sub='',bod='';
+switch(oV){
+    case'1':to='support@support.whatsapp.com';sub='Appeal for WhatsApp Account';bod=`Greetings, WhatsApp support team. Let me introduce myself (VALL). I would like to request assistance. My account may have been permanently blocked 24-1 hour ago. I would like to request that it be unlocked within 1-6 hours as soon as possible. I would like to appeal my WhatsApp number https://wa.me/${pN} for violating the terms of service. I apologize https://www.whatsapp.com/legal/terms-of-service?lang=id_ID without realizing it. I apologize for my behavior with the WhatsApp application because it violated WhatsApp's privacy policy https://www.whatsapp.com/legal/privacy-policy?lang=id_ID https://faq.whatsapp.com/465883178708358?locale=id_ID I need this number for work and to contact a sick family member. I would like to ask for your assistance. Thank you for your help. I hope the appeal process for my account goes smoothly. Regards. I am [VALL]`;break;
+    case'2':to='faq@support.whatsapp.com,iphone@support.whatsapp.com,android@support.whatsapp.com,help@support.whatsapp.com,account-recovery@whatsapp.com';sub='Account Block Appeal';bod=`Hello respected whatsapp support team, I am one of your whatsapp messenger and business application users, In the past few days I have experienced what is called blocking my whatsapp account ${pN}, Which started from spam blocking and became a permanent block and I don't know why my account continues to be blocked, Previously I have followed all the rules and privacy policies of whatsapp and why my account can be blocked continuously which results in my whatsapp being permanently blocked ????, Please the whatsapp support team to immediately check my activity and immediately lift the block on my account. Thank you`;break;
+    case'3':to='appeals@support.whatsapp.com,android@support.whatsapp.com,iphone@support.whatsapp.com,support@support.whatsapp.com,support@whatsapp.com,fa@support.whatsapp.com,banned-accounts@whatsapp.com';sub='طلب استئناف لحساب واتساب';bod=`تحية طيبة إلى فريق واتساب والمطور مارك زوكربيرغ المحترمين،
+
+أكتب هذه الرسالة بآمال كبيرة بأن تقوموا بمراجعة حالة حسابي على واتساب الذي تم حظره بشكل دائم لأكثر من شهرين. أنا أدرك تمامًا أهمية استخدام التطبيق وفقًا للسياسات المعتمدة، وإذا كان قد حدث أي خطأ غير مقصود مني، فأنا أقدم خالص اعتذاري.
+
+رقم حسابي:
+[https://www.whatsapp.com/contact/?subject=${pN}@support.whatsapp.com]
+
+يُعد واتsاب وسيلة الاتصال الأساسية بالنسبة لي، سواء للأغراض الشخصية أو العائلية أو المهنية. وخلال فترة الحظر، واجهت صعوبات كثيرة في التواصل مع الأشخاص المهمين. لذلك، أرجو منكم النظر بعين الاعتبار في إعادة تفعيل حسابي.
+
+لقد قرأت وفهمت شروط خدمة واتساب الرسمية والمذكورة في الروابط التالية:
+[https://www.whatsapp.com/legal/terms-of-service] +
+[https://faq.whatsapp.com/361005896189245/?helpref=uf_share] +
+[https://faq.whatsapp.com/1095301557782068/?helpref=uf_share]
+
+وأنا على استعداد تام للالتزام بجميع القواعد والسياسات في المستقبل، وأتعهد بعدم تكرار أي مخالفة. أرجو منكم التفهم والنظر في حالتي بعين الرحمة، وأتمنى دعم المطور والفريق المسؤول.
+
+شكرًا لكم على وقتكم واهتمامكم. آمل بشدة أن أحصل على رد إيجابي قريبًا.
+
+مع خالص الاحترام،`;break;
+    case'4':to='support@support.whatsapp.com';sub=`Solicitud de revisión manual – Cuenta de WhatsApp suspendida (${pN})`;bod=`Estimado equipo de soporte de WhatsApp y Meta AI,
+
+Espero que este mensaje les encuentre bien. Mi cuenta de WhatsApp con el número ${pN} ha estado suspendida durante aproximadamente tres semanas, y solicito amablemente una revisión manual detallada de este caso.
+
+Pido disculpas sinceras si en algún momento se produjeron actividades no intencionales desde mi cuenta que pudieron haber sido detectadas como una violación de los Términos de Servicio de WhatsApp. Les aseguro que nunca fue mi intención infringir las reglas. Respeto profundamente las políticas de WhatsApp y me comprometo plenamente a cumplirlas en el futuro.
+
+Esta cuenta es muy importante para mí, ya que la utilizo para la comunicación diaria con mi familia y para responsabilidades profesionales. La suspensión prolongada me ha causado serias dificultades, por lo que les ruego su ayuda para restaurar mi acceso lo antes ممكن.
+
+Agradezco de antemano su tiempo y consideración en revisar esta apelación. Muchas gracias por su colaboración y apoyo.
+
+Atentamente,  
+Fierlyy Arkane  
+Número de WhatsApp: ${pN}`;break;
+    case'5':to='android@support.whatsapp.com,support@support.whatsapp.com,iphone@support.whatsapp.com,smb@support.whatsapp.com,accessibility@support.whatsapp.com';sub='Solicitud de restablecimiento de OTP para cuenta de WhatsApp';bod=`Estimado equipo de soporte de WhatsApp,
+
+Mi nombre es Laura Fernández y solicito amablemente el restablecimiento del código OTP de mi cuenta vinculada al número ${pN}. No he podido recibir el código y necesito acceso urgente a mi cuenta para continuar con mis actividades diarias.
+
+Agradezco de antemano su rápida atención a este asunto.`;break;
+}
+window.location.href=`mailto:${to}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(bod)}`;
+}
+
+// Send email free
+function sFE(){
+const pN=freeInput.value;
+const to='support@support.whatsapp.com';
+const subject='Richiesta di sblocco account WhatsApp';
+const body=`Ciao buon pomeriggio, caro team di WhatsApp, sono un utente WhatsApp che utilizza WhatsApp da molto tempo con il numero ${pN}, ho un problema con il mio account WhatsApp che non posso più utilizzare WhatsApp perché qualcuno irresponsabile ha violato il mio Account WhatsApp per azioni illegali. Quindi è stato rilevato che il mio account WhatsApp ha commesso un atto illegale. Ho davvero bisogno del mio account WhatsApp per il mio lavoro d'ufficio perché c'è una riunione importante di cui discutere in questa riunione, quindi ho davvero bisogno di quel numero di poter avere notizie dell'incontro di oggi lo chiedo potete aiutarmi, grazie al team di Whatsapp.`;
+
+window.location.href=`mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+</script>
+</body>
+</html>
